@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>박지영 | 3년차 풀스택 개발자</title>
-<meta name="description" content="3년차 풀스택 개발자 박지영의 포트폴리오입니다.">
-<meta property="og:title" content="박지영 | 3년차 풀스택 개발자">
+<title>박지영 | 물류 시스템 풀스택 개발자</title>
+<meta name="description" content="물류 시스템 풀스택 개발자 박지영의 포트폴리오입니다.">
+<meta property="og:title" content="박지영 | 물류 시스템 풀스택 개발자">
 <meta property="og:description" content="입고부터 재고, 출고와 설비 연동까지. 데이터가 실물과 어긋나지 않는 구조를 만듭니다.">
 <meta property="og:locale" content="ko_KR">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -42,41 +42,41 @@ a{color:inherit}
 .page{max-width:1160px;margin:0 auto;padding:28px 24px 48px;display:grid;grid-template-columns:380px 1fr;gap:32px;align-items:start}
 
 /* ───── 왼쪽 프로필 카드 (터미널 창) ───── */
-.profile{position:sticky;top:24px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 1px 2px rgba(20,26,43,.04)}
-.term{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);background:#FAFBFE}
+.profile{
+  position:sticky;top:20px;max-height:calc(100vh - 40px);
+  display:flex;flex-direction:column;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 1px 2px rgba(20,26,43,.04);
+  font-size:15px;
+}
+.term{display:flex;align-items:center;gap:10px;padding:11px 16px;border-bottom:1px solid var(--line);background:#FAFBFE;flex:none}
 .dots{display:flex;gap:6px}
 .dots i{width:11px;height:11px;border-radius:50%;display:block}
 .dots i:nth-child(1){background:#FF5F57}.dots i:nth-child(2){background:#FEBC2E}.dots i:nth-child(3){background:#28C840}
-.path{font-family:var(--mono);font-size:12.5px;color:var(--muted);flex:1}
-.motion{font:inherit;font-size:12px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
-.motion[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.pbody{padding:24px}
-.who{display:flex;gap:18px;align-items:center}
-.mono-avatar{width:96px;height:118px;border-radius:14px;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:var(--mono);font-weight:600;font-size:22px;letter-spacing:.04em;flex:none;position:relative;overflow:hidden}
-.mono-avatar::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:repeating-linear-gradient(90deg,rgba(255,255,255,.28) 0 2px,transparent 2px 5px,rgba(255,255,255,.28) 5px 6px,transparent 6px 9px)}
-.status{font-family:var(--mono);font-size:12px;color:var(--ok);display:flex;align-items:center;gap:6px;margin:0 0 4px}
-.status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
-.who h1{font-size:32px;line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}
-.who .meta{font-size:13.5px;color:var(--muted);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-.chip{display:inline-block;font-family:var(--mono);font-size:11.5px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:1px 7px;border-radius:4px}
-.quote{margin:20px 0 4px;padding:14px 16px;border-left:4px solid var(--accent);background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 10px 10px 0;font-size:15.5px;font-weight:600;line-height:1.55}
-.pgroup{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
-.pgroup h2{font-size:12.5px;color:var(--accent);margin:0 0 8px;font-weight:700}
+.path{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--muted)}
+.pbody{flex:1;min-height:0;overflow-y:auto;padding:26px 24px 24px;scrollbar-width:thin;scrollbar-color:#C6CEE6 transparent}
+.pbody::-webkit-scrollbar{width:6px}
+.pbody::-webkit-scrollbar-thumb{background:#C6CEE6;border-radius:3px}
+.who h1{font-size:34px;line-height:1.15;margin:0 0 8px;letter-spacing:-.02em}
+.who .meta{font-size:14px;color:var(--muted);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.chip{display:inline-block;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:1px 7px;border-radius:4px}
+.quote{margin:20px 0 0;padding:14px 16px;border-left:4px solid var(--accent);background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 10px 10px 0;font-size:16px;font-weight:600;line-height:1.55}
+.pgroup{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}
+.pgroup h2{font-size:13px;color:var(--accent);margin:0 0 10px;font-weight:700}
 .links{display:flex;flex-wrap:wrap;gap:6px 16px}
-.links a{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-weight:600;text-decoration:none;font-size:14px}
+.links a{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-weight:600;text-decoration:none;font-size:15px}
 .links a:hover{text-decoration:underline}
 .links svg{width:16px;height:16px}
 .rowlist{list-style:none;margin:0;padding:0}
-.rowlist li{display:flex;justify-content:space-between;gap:12px;padding:3px 0;font-size:14px}
+.rowlist li{display:flex;justify-content:space-between;gap:12px;padding:4px 0;line-height:1.5}
 .rowlist b{font-weight:700}
-.rowlist small{color:var(--muted);font-size:12.5px;margin-left:4px}
-.rowlist .d{color:var(--muted);font-size:12.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rowlist small{color:var(--muted);font-size:13px;margin-left:5px}
+.rowlist .d{color:var(--muted);font-size:13.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .rowlist .now{color:var(--signal);font-weight:700}
-.stack{display:flex;flex-wrap:wrap;gap:5px;margin:0;padding:0;list-style:none}
-.stack li{font-size:12.5px;padding:2px 8px;border:1px solid var(--line);border-radius:6px;background:#FAFBFE}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.stack li{font-size:13.5px;line-height:1.6;padding:1px 9px;border:1px solid var(--line);border-radius:6px;background:#FAFBFE}
 .stack li.k{border-color:transparent;background:var(--accent-soft);color:var(--accent);font-weight:600}
-.sublabel{font-size:12px;color:var(--muted);margin:10px 0 5px}
-.sublabel:first-of-type{margin-top:0}
+.stackgrid{display:grid;grid-template-columns:74px 1fr;gap:10px 8px;align-items:start}
+.sublabel{font-size:13.5px;color:var(--muted);margin:0;line-height:2}
 
 /* ───── 오른쪽 본문 ───── */
 main{min-width:0}
@@ -129,16 +129,15 @@ section{margin-bottom:44px}
 .about-page p{font-size:13.5px;color:var(--muted);margin:8px 0 0}
 footer{font-size:12.5px;color:var(--muted);margin-top:18px}
 
-/* 등장 효과 (움직임 끄기로 해제) */
+/* 등장 효과 */
 .reveal{opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
 .reveal.in{opacity:1;transform:none}
-html.still .reveal{opacity:1;transform:none;transition:none}
-html.still *{transition:none !important;scroll-behavior:auto !important}
 @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
 @media (max-width:960px){
   .page{grid-template-columns:1fr;padding:16px 14px 40px;gap:24px}
-  .profile{position:static}
+  .profile{position:static;max-height:none}
+  .pbody{overflow:visible}
 }
 @media (max-width:560px){
   .case-btn{grid-template-columns:36px 1fr 28px;gap:10px;padding:14px}
@@ -146,7 +145,6 @@ html.still *{transition:none !important;scroll-behavior:auto !important}
   .chev{width:28px;height:28px}
   .case-pad{padding:0 14px 16px}
   .who h1{font-size:28px}
-  .mono-avatar{width:80px;height:98px}
 }
 </style>
 </head>
@@ -157,20 +155,17 @@ html.still *{transition:none !important;scroll-behavior:auto !important}
 <aside class="profile" aria-label="프로필">
   <div class="term">
     <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-    <span class="path">~/park-jiyoung/profile</span>
-    <button type="button" class="motion" id="motion" aria-pressed="false">움직임 끄기</button>
+    <span class="path">3년차 풀스택 개발자</span>
   </div>
   <div class="pbody">
     <div class="who">
-      <div class="mono-avatar" aria-hidden="true">PJY</div>
       <div>
-        <p class="status">3년차 풀스택 개발자</p>
         <h1>박지영</h1>
         <div class="meta">경기 구리 · <span class="chip">WMS</span><span class="chip">WCS</span><span class="chip">OMS</span></div>
       </div>
     </div>
 
-    <p class="quote">현장의 흐름을 이해하고 데이터를 지키는 3년차 풀스택 개발자입니다.</p>
+    <p class="quote">현장의 흐름을 이해하고 데이터를 지키는 풀스택 개발자입니다.</p>
 
     <div class="pgroup">
       <h2>연락처</h2>
@@ -182,17 +177,17 @@ html.still *{transition:none !important;scroll-behavior:auto !important}
     <div class="pgroup">
       <h2>경력</h2>
       <ul class="rowlist">
-        <li><span><b>모아시스템즈</b><small>주임 · Backend, Frontend</small></span><span class="d">2023.12 ~ <span class="now">재직</span></span></li>
+        <li><span><b>모아시스템즈</b><small>주임</small></span><span class="d">2023.12 ~ <span class="now">재직</span></span></li>
       </ul>
     </div>
 
     <div class="pgroup">
       <h2>프로젝트</h2>
       <ul class="rowlist">
-        <li><span>ISK 레거시 시스템 Java 컨버전</span><span class="d">2026.09 ~ 진행중</span></li>
-        <li><span>자사 WMS 메시징 모듈 고도화</span><span class="d">2026.07 ~ 08</span></li>
+        <li><span>ISK 레거시 시스템 Java 컨버전</span><span class="d">2026.09 ~ 진행 중</span></li>
+        <li><span>자사 WMS 메시징 모듈 고도화</span><span class="d">2026.07 ~ 2026.08</span></li>
         <li><span>현대글로비스 WCS 1차, 2차</span><span class="d">2025.10 ~ 2026.07</span></li>
-        <li><span>인천국제공항 내 WMS 구축</span><span class="d">2025.04 ~ 10</span></li>
+        <li><span>인천국제공항 내 WMS 구축</span><span class="d">2025.04 ~ 2026.10</span></li>
         <li><span>에어뱅크 WMS/OMS 고도화</span><span class="d">2024.12 ~ 2025.04</span></li>
         <li><span>HL홀딩스 WMS 구축</span><span class="d">2023.12 ~ 2024.12</span></li>
       </ul>
@@ -201,27 +196,29 @@ html.still *{transition:none !important;scroll-behavior:auto !important}
     <div class="pgroup">
       <h2>사이드 프로젝트</h2>
       <ul class="rowlist">
-         <li><span><a href="#side" style="text-decoration:none">포켓스톡</a><small>개인</small></span><span class="d now">2026.10 ~ 진행 중</span></li>
+        <li><span><a href="#side" style="text-decoration:none"><b>포켓스톡</b></a><small>소규모 ERP + WMS</small></span><span class="d now">2026.10 ~ 진행 중</span></li>
       </ul>
     </div>
 
     <div class="pgroup">
       <h2>교육</h2>
       <ul class="rowlist">
-        <li><span><b>쌍용교육센터</b><small>Java 개발자 양성과정</small></span><span class="d">2023.03 ~ 08</span></li>
+        <li><span><b>쌍용교육센터</b><small>Java 개발자 양성과정</small></span><span class="d">2023.03 ~ 2023.08</span></li>
       </ul>
     </div>
 
     <div class="pgroup">
       <h2>기술 스택</h2>
-      <p class="sublabel">Backend</p>
-      <ul class="stack"><li class="k">Java</li><li class="k">Spring Boot</li><li class="k">MyBatis</li><li>전자정부표준프레임워크</li><li>WebSocket</li><li>Redis Pub/Sub</li><li>JasperReports</li></ul>
-      <p class="sublabel">Database</p>
-      <ul class="stack"><li class="k">Oracle</li><li class="k">MariaDB</li><li>MySQL</li><li>쿼리 분석, 인덱스 개선</li></ul>
-      <p class="sublabel">Frontend</p>
-      <ul class="stack"><li class="k">Vue 3</li><li>Quasar</li><li>JavaScript</li><li>React, Next.js</li><li>HTML5</li></ul>
-      <p class="sublabel">Infra / Tools</p>
-      <ul class="stack"><li>Git</li><li>Jenkins</li><li>Firebase</li><li>MCCS Active/Standby 이중화 배포</li></ul>
+      <div class="stackgrid">
+        <p class="sublabel">Backend</p>
+        <ul class="stack"><li class="k">Java</li><li class="k">Spring Boot</li><li class="k">MyBatis</li><li>전자정부프레임워크</li><li>WebSocket</li><li>Redis Pub/Sub</li><li>JasperReports</li></ul>
+        <p class="sublabel">Database</p>
+        <ul class="stack"><li class="k">Oracle</li><li class="k">MariaDB</li><li>MySQL</li><li>쿼리 분석, 인덱스 개선</li></ul>
+        <p class="sublabel">Frontend</p>
+        <ul class="stack"><li class="k">Vue 3</li><li class="k">React</li><li>Next.js</li><li>Quasar</li><li>JavaScript</li><li>HTML5</li></ul>
+        <p class="sublabel">Infra</p>
+        <ul class="stack"><li>Git</li><li>Jenkins</li><li>Docker</li><li>Firebase</li><li>MCCS Active/Standby 배포</li></ul>
+      </div>
     </div>
   </div>
 </aside>
@@ -394,7 +391,7 @@ html.still *{transition:none !important;scroll-behavior:auto !important}
 
   <section id="side" class="reveal">
     <p class="eyebrow">// SIDE PROJECT</p>
-    <div class="sec-head"><h2>포켓스톡 (Pocket Stock)</h2></div>
+    <div class="sec-head"><h2>포켓스톡 (Pocket Stock)</h2><p>업무 분석부터 설계까지 직접 해 보는 개인 프로젝트</p></div>
 
     <article class="case open">
       <button class="case-btn" aria-expanded="true"><span class="num">P1</span><span><h3>소상공인을 위한 소규모 ERP + WMS</h3><span class="sub">개인 프로젝트 · Next.js, Spring Boot<span class="now">진행 중</span></span></span><span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="m6 15 6-6 6 6"/></svg></span></button>
@@ -421,14 +418,6 @@ html.still *{transition:none !important;scroll-behavior:auto !important}
 <script>
 (function(){
   var root=document.documentElement;
-  // 움직임 끄기
-  var mBtn=document.getElementById('motion');
-  var still=false;
-  try{still=localStorage.getItem('still')==='1'}catch(e){}
-  function applyMotion(){root.classList.toggle('still',still);mBtn.setAttribute('aria-pressed',still?'true':'false');mBtn.textContent=still?'움직임 켜기':'움직임 끄기';}
-  applyMotion();
-  mBtn.addEventListener('click',function(){still=!still;try{localStorage.setItem('still',still?'1':'0')}catch(e){}applyMotion();});
-
   // 카드 접기/펼치기
   document.querySelectorAll('.case-btn').forEach(function(b){
     b.addEventListener('click',function(){
